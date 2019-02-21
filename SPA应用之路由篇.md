@@ -24,7 +24,8 @@
     var current = ''; // 当前url
 
     // url变化监听器
-    if( ('onhashchange' in window) && ((typeof document.documentMode === 'undefined') || document.documentMode == 8)) {
+    if (('onhashchange' in window)
+        && ((typeof document.documentMode === 'undefined') || document.documentMode == 8)) {
         window.onhashchange = hashChange;
         return;
     }
